@@ -748,7 +748,7 @@ function update(dt){
   if(!G.esc)for(const a of G.ar)if(!a.done){
     if(!a.on){if(p.mode!=='dead'&&p.x>(a.x+2.5)*T&&p.x<(a.x+a.w-3)*T){a.on=true;a.i=-1;a.cd=.05;gate(a,5);G.cp={x:(a.x+3)*T,y:F*T};S.clang();shake(8)}}
     else{const left=G.en.filter(e=>e.x>a.x*T&&e.x<(a.x+a.w)*T).length;
-      if(!left&&(a.cd-=dt)<=0&&p.mode!=='dead'){a.i++;a.cd=.25;if(a.i<a.waves.length)for(const [t,x,y] of a.waves[a.i]){spawn(t,(a.x+x+.5)*T,(y||F)*T,t==='b'||t==='d'?1:.42);if(t!=='b'&&t!=='d'&&t!=='t'&&random()<D().x)spawn(t,(a.x+clamp(x+(x>17?-1:1),4,30)+.5)*T,(y||F)*T,.7)}else{a.done=true;gate(a,0);G.cp={x:(a.x+a.w-4)*T,y:F*T};award('Cuarto despejado',40,'room');slowmo(.25);S.rank();heal(35)}}}
+      if(!left&&(a.cd-=dt)<=0&&p.mode!=='dead'){a.i++;a.cd=.25;if(a.i<a.waves.length)for(const [t,x,y] of a.waves[a.i]){spawn(t,(a.x+x+.5)*T,(y||F)*T,t==='b'||t==='d'?1:.42);if(t!=='b'&&t!=='d'&&t!=='t'&&random()<D().x)spawn(t,(a.x+clamp(x+(x>17?-1:1),4,30)+.5)*T,(y||F)*T,.7)}else{a.done=true;gate(a,0);G.cp={x:(a.x+a.w-4)*T,y:F*T};award('Cuarto despejado',40,'room');slowmo(.25);S.rank();p.fury=min(100,p.fury+20)}}}
   }
   if(G.esc){G.esc-=dt;if(fx)G.shake=max(G.shake,2.5);if(random()<.25)part(G.cam.x+rnd(0,VW),G.cam.y,0,rnd(100,500),rnd(8,24),L.tl2,2,'box');
     if(G.esc<=0&&p.mode!=='dead'){G.esc=.01;p.iv=0;p.hp=1;hitP(99,1)}
