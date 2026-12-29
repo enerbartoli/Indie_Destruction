@@ -20,4 +20,4 @@ El progreso se guarda en el navegador de cada computadora.
 
 ## Homenajes
 
-Cada piso se inspira en el ambiente de un juego indie: Cuphead, Hollow Knight, Shovel Knight, Undertale, Pizza Tower, Celeste, Katana ZERO, The Binding of Isaac, Terraria, Hades, Cult of the Lamb y ULTRAKILL. Los mapas, dibujos, los personajes y la música son propios. Este proyecto no está asociado con esos juegos ni con sus creadores.
+Cada piso se inspira en el ambiente de un juego indie: Cuphead, Hollow Knight, Shovel Knight, Undertale, Pizza Tower, Celeste, Katana ZERO, The Binding of Isaac, Terraria, Hades, Cult of the Lamb y ULTRAKILL. Los mapas, los dibujos, los personajes y la música son propios. Este proyecto no está asociado con esos juegos ni con sus creadores.
